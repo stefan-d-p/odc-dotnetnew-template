@@ -1,15 +1,55 @@
 {
   "$schema": "http://json.schemastore.org/template",
   "author": "Stefan Weber",
-  "classifications": ["ODC"],
+  "classifications": ["OutSystems", "ODC", "Library"],
   "name": "ODC External Logic Library",
+  "description": "A solution with an OutSystems Developer Cloud (ODC) External Logic library and an NUnit test project.",
   "identity": "ODC.ExternalLogic.Library.CSharp",
   "groupIdentity": "ODC.ExternalLogic.Library",
   "shortName": "odc",
   "tags": {
     "language": "C#",
-    "type": "project"
+    "type": "solution"
   },
-  "sourceName": "ODCExternalLogic",
-  "preferNameDirectory": true
+  "preferNameDirectory": true,
+  "guids": [
+    "983AC392-D5F5-45EB-A805-F2679E84A403",
+    "99ABF8F4-848C-42BE-BB55-50BDAC74DFB4"
+  ],
+  "forms": {
+    "identity": { "identifier": "identity" }
+  },
+  "symbols": {
+    "projectName": {
+      "type": "derived",
+      "valueSource": "name",
+      "valueTransform": "identity",
+      "replaces": "ODCExternalLogic",
+      "fileRename": "ODCExternalLogic"
+    },
+    "rootNamespace": {
+      "type": "generated",
+      "generator": "regex",
+      "replaces": "ODCExternalLogicNs",
+      "parameters": {
+        "source": "name",
+        "steps": [
+          { "regex": "[^A-Za-z0-9_.]", "replacement": "_" },
+          { "regex": "^([0-9])", "replacement": "_$1" },
+          { "regex": "\\.([0-9])", "replacement": "._$1" }
+        ]
+      }
+    },
+    "libraryName": {
+      "type": "generated",
+      "generator": "regex",
+      "replaces": "ODCLibraryName",
+      "parameters": {
+        "source": "name",
+        "steps": [
+          { "regex": "[^A-Za-z0-9_]", "replacement": "" }
+        ]
+      }
+    }
+  }
 }
