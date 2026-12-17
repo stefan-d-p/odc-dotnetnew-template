@@ -2,6 +2,8 @@
 
 This repository contains a dotnet new template for OutSystems Developer Cloud External Logic.
 
+Requires the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0). The generated projects target `net10.0`, the version ODC expects for External Logic libraries.
+
 To install
 
 - Clone this repository

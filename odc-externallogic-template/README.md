@@ -15,6 +15,9 @@ An OutSystems Developer Cloud (ODC) External Logic library, created from the
 
 ## Build and test
 
+Requires the .NET 10 SDK. The projects target `net10.0`, the version ODC expects for
+External Logic libraries.
+
 ```
 dotnet build
 dotnet test
