@@ -1,15 +1,8 @@
-namespace ODCExternalLogic.Test;
+namespace ODCExternalLogicNs.Test;
 
-public class Tests
+public class ExternalLogicTests
 {
-
-    private static readonly IODCExternalLogic _actions = new ODCExternalLogic();
-
-    [SetUp]
-    public void Setup()
-    {
- 
-    }
+    private readonly IExternalLogic _actions = new ExternalLogic();
 
     [Test]
     public void Echo_Returns_Successful()

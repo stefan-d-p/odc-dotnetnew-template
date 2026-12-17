@@ -13,7 +13,7 @@ Run the following command
 dotnet new install .\
 ```
 
-This adds a new dotnet template **ODC External Logic Library** with a shortname **ODC**
+This adds a new dotnet template **ODC External Logic Library** with a shortname **odc**
 
 To create a new solution run the following command
 
@@ -21,7 +21,7 @@ To create a new solution run the following command
 dotnet new odc --name <YourSolutionName>
 ```
 
-This creates a new folder _YourSolutionName_ containing a solution with two projects.
+This creates a new folder _YourSolutionName_ containing the solution _YourSolutionName.sln_ with two projects.
 
 - The library project
 - A NUnit testproject
