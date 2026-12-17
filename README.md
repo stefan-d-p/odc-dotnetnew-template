@@ -28,6 +28,8 @@ This creates a new folder _YourSolutionName_ containing the solution _YourSoluti
 
 with a sample action **Echo** and a corresponding test.
 
+It also contains the scripts `publish.ps1` (Windows) and `publish.sh` (macOS/Linux). They run the tests, publish the library for `linux-x64` and create the ZIP file to upload to ODC in `artifacts/`. The generated solution's README describes how to use them.
+
 See _Extend your apps with external logic_ in the OutSystems ODC Documentation on how to pack and upload your external logic library -> [OutSystems Documentation]
 
 [OutSystems Documentation]: https://success.outsystems.com/documentation/outsystems_developer_cloud/building_apps/extend_your_apps_with_external_logic/
