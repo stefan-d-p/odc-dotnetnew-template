@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Packs odc-externallogic-template/ as a dotnet new template package: dotnet pack -o artifacts -->
+
+  <PropertyGroup>
+    <PackageType>Template</PackageType>
+    <PackageId>WithoutSystems.OutSystems.Templates</PackageId>
+    <PackageVersion>1.0.0</PackageVersion>
+    <Title>ODC External Logic Library template</Title>
+    <Authors>Stefan Weber</Authors>
+    <Description>dotnet new template for OutSystems Developer Cloud (ODC) External Logic libraries: a solution with a C# library, an NUnit test project with an in-memory File Storage provider, and publish scripts that create the ZIP to upload to ODC.</Description>
+    <PackageTags>dotnet-new;templates;outsystems;odc;external-logic</PackageTags>
+    <PackageProjectUrl>https://github.com/stefan-d-p/odc-dotnetnew-template</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/stefan-d-p/odc-dotnetnew-template</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <IncludeContentInPack>true</IncludeContentInPack>
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <ContentTargetFolders>content</ContentTargetFolders>
+    <!-- Keep dot files such as .template.config and .gitignore in the package. -->
+    <NoDefaultExcludes>true</NoDefaultExcludes>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <!-- NU5128: a template package has no lib folder on purpose.
+         NU5110/NU5111: publish.ps1 is template content, not a NuGet install script. -->
+    <NoWarn>$(NoWarn);NU5128;NU5110;NU5111</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="odc-externallogic-template\**\*"
+             Exclude="odc-externallogic-template\**\bin\**;odc-externallogic-template\**\obj\**;odc-externallogic-template\**\artifacts\**;odc-externallogic-template\**\.vs\**;odc-externallogic-template\**\*.user" />
+    <None Include="README.md" Pack="true" PackagePath="\" />
+    <None Include="odc-externallogic-template\.template.config\icon.png" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>
