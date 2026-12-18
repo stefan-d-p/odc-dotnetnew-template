@@ -28,7 +28,7 @@ This creates a new folder _YourSolutionName_ containing the solution _YourSoluti
 - The library project
 - A NUnit testproject
 
-with a sample action **Echo** and a corresponding test.
+with the sample actions **Echo** and **ToUpperCase** and corresponding tests. **ToUpperCase** reads and creates an ODC File through the File Storage SDK. Its test uses the in-memory File Storage provider in the test project, so it runs without ODC.
 
 It also contains the scripts `publish.ps1` (Windows) and `publish.sh` (macOS/Linux). They run the tests, publish the library for `linux-x64` and create the ZIP file to upload to ODC in `artifacts/`. The generated solution's README describes how to use them.
 
